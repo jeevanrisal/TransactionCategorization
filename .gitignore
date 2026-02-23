@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Office temporary files
+~$*
+
+# Python cache (if scripts are added later)
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local env files
+.env
+.env.*
+
+# Duplicate archives / exports
+*.zip
